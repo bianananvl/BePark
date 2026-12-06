@@ -34,7 +34,7 @@ Previously, drivers across Benilde's separate campus buildings had to physically
 
 ## 🗄️ Database Schema & Diagram
 
-![BePark Database Diagram](images/database-diagram.png)
+![BePark Database Diagram](database-diagram.png)
 
 | Table | Purpose |
 | :--- | :--- |
