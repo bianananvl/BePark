@@ -1,0 +1,286 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{85CE7D6C-7DCC-4EB5-8888-9810F96618B3}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>INFODBM_Finals</RootNamespace>
+    <AssemblyName>INFODBM_Finals</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="EntityFramework, Version=6.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089, processorArchitecture=MSIL">
+      <HintPath>..\packages\EntityFramework.6.2.0\lib\net45\EntityFramework.dll</HintPath>
+    </Reference>
+    <Reference Include="EntityFramework.SqlServer, Version=6.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089, processorArchitecture=MSIL">
+      <HintPath>..\packages\EntityFramework.6.2.0\lib\net45\EntityFramework.SqlServer.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Runtime.Serialization" />
+    <Reference Include="System.Security" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Account.cs">
+      <DependentUpon>BeParkModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="AddVehicles.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AddVehicles.Designer.cs">
+      <DependentUpon>AddVehicles.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Admin.cs">
+      <DependentUpon>BeParkModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="AdminProfile.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AdminProfile.Designer.cs">
+      <DependentUpon>AdminProfile.cs</DependentUpon>
+    </Compile>
+    <Compile Include="AdminSlotDetails.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AdminSlotDetails.Designer.cs">
+      <DependentUpon>AdminSlotDetails.cs</DependentUpon>
+    </Compile>
+    <Compile Include="BeParkModel.Context.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>BeParkModel.Context.tt</DependentUpon>
+    </Compile>
+    <Compile Include="BeParkModel.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>BeParkModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="BeParkModel.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>BeParkModel.edmx</DependentUpon>
+    </Compile>
+    <Compile Include="Building.cs">
+      <DependentUpon>BeParkModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Driver.cs">
+      <DependentUpon>BeParkModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="AdminDashboard.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AdminDashboard.Designer.cs">
+      <DependentUpon>AdminDashboard.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HeaderControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="HeaderControl.Designer.cs">
+      <DependentUpon>HeaderControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Login.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Login.Designer.cs">
+      <DependentUpon>Login.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ParkingLog.cs">
+      <DependentUpon>BeParkModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="ParkingLogAudit.cs">
+      <DependentUpon>BeParkModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="ParkingLogsHistory.cs">
+      <DependentUpon>BeParkModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Slot.cs">
+      <DependentUpon>BeParkModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="sp_helpdiagramdefinition_Result.cs">
+      <DependentUpon>BeParkModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="sp_helpdiagrams_Result.cs">
+      <DependentUpon>BeParkModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="sysdiagram.cs">
+      <DependentUpon>BeParkModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="udfGetBuildingGrid_Result.cs">
+      <DependentUpon>BeParkModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="UserDashboard.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UserDashboard.Designer.cs">
+      <DependentUpon>UserDashboard.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserProfile.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UserProfile.Designer.cs">
+      <DependentUpon>UserProfile.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserSlotDetails.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UserSlotDetails.Designer.cs">
+      <DependentUpon>UserSlotDetails.cs</DependentUpon>
+    </Compile>
+    <Compile Include="uspGetAdminProfile_Result.cs">
+      <DependentUpon>BeParkModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="uspGetBuildingDashboard_Result.cs">
+      <DependentUpon>BeParkModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="uspGetDriverProfile_Result.cs">
+      <DependentUpon>BeParkModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="uspGetParkingLogsHistory_Result.cs">
+      <DependentUpon>BeParkModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="uspInsertSlot_Result.cs">
+      <DependentUpon>BeParkModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="uspInsertVehicle_Result.cs">
+      <DependentUpon>BeParkModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="uspLogin_Result.cs">
+      <DependentUpon>BeParkModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="uspUpdateAdminProfile_Result.cs">
+      <DependentUpon>BeParkModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="uspUpdateProfile_Result.cs">
+      <DependentUpon>BeParkModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="uspUpdateSlot_Result.cs">
+      <DependentUpon>BeParkModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Vehicle.cs">
+      <DependentUpon>BeParkModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="viewDriverProfile.cs">
+      <DependentUpon>BeParkModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="ViewDrivers.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ViewDrivers.Designer.cs">
+      <DependentUpon>ViewDrivers.cs</DependentUpon>
+    </Compile>
+    <Compile Include="viewOverallParkingSlot.cs">
+      <DependentUpon>BeParkModel.tt</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="AddVehicles.resx">
+      <DependentUpon>AddVehicles.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AdminDashboard.resx">
+      <DependentUpon>AdminDashboard.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AdminProfile.resx">
+      <DependentUpon>AdminProfile.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AdminSlotDetails.resx">
+      <DependentUpon>AdminSlotDetails.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="HeaderControl.resx">
+      <DependentUpon>HeaderControl.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Login.resx">
+      <DependentUpon>Login.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="UserDashboard.resx">
+      <DependentUpon>UserDashboard.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserProfile.resx">
+      <DependentUpon>UserProfile.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserSlotDetails.resx">
+      <DependentUpon>UserSlotDetails.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ViewDrivers.resx">
+      <DependentUpon>ViewDrivers.cs</DependentUpon>
+    </EmbeddedResource>
+    <EntityDeploy Include="BeParkModel.edmx">
+      <Generator>EntityModelCodeGenerator</Generator>
+      <LastGenOutput>BeParkModel.Designer.cs</LastGenOutput>
+    </EntityDeploy>
+    <None Include="BeParkModel.edmx.diagram">
+      <DependentUpon>BeParkModel.edmx</DependentUpon>
+    </None>
+    <None Include="packages.config" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="BeParkModel.Context.tt">
+      <Generator>TextTemplatingFileGenerator</Generator>
+      <DependentUpon>BeParkModel.edmx</DependentUpon>
+      <LastGenOutput>BeParkModel.Context.cs</LastGenOutput>
+    </Content>
+    <Content Include="BeParkModel.tt">
+      <Generator>TextTemplatingFileGenerator</Generator>
+      <DependentUpon>BeParkModel.edmx</DependentUpon>
+      <LastGenOutput>BeParkModel.cs</LastGenOutput>
+    </Content>
+  </ItemGroup>
+  <ItemGroup>
+    <Service Include="{508349B6-6B84-4DF5-91F0-309BEEBAD82D}" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
