@@ -1,16 +1,16 @@
-# 🚗 BePark — Benilde Parking Tracking System
+# BePark — Benilde Parking Tracking System
 
 A real-time campus parking management and tracking desktop application built with **C# (.NET Framework Windows Forms)**, **Entity Framework 6.2.0 (Database-First)**, and **Microsoft SQL Server (SSMS)**. Developed for **Database Management 2 (INFODBM)** at **De La Salle–College of Saint Benilde** to eliminate manual "Full Parking" guesswork across campus buildings.
 
 ---
 
-## 📋 Overview & Problem Solved
+## Overview & Problem Solved
 
 Previously, drivers across Benilde's separate campus buildings had to physically drive to each gate only to encounter manual "Full Parking" signs, causing perimeter traffic congestion and wasted time. **BePark** centralizes real-time slot monitoring across three campuses—**School of Design and Arts (SDA)**, **The Atrium at Benilde (ATRI)**, and **Angelo King International Center (AKIC)**—while separating **Student** and **Faculty** slot allocations and enforcing database-level audit logging.
 
 ---
 
-## ✨ Key Features
+## Key Features
 
 * **Role-Based Authentication (`uspLogin`):** Routes users based on role (`Admin`, `Student`, or `Faculty`) to dedicated interfaces.
 * **Real-Time Campus Vacancy Counters (`uspGetBuildingDashboard` & `udfGetAvailableSlotsCount`):** Displays live available parking slot counts per building (`SDA`, `ATRI`, `AKIC`), dynamically filtered for Student, Faculty, or Admin views.
@@ -108,7 +108,7 @@ Because this project uses **.NET Framework `4.7.2` Windows Forms** and **Entity 
 
 ---
 
-## 🚀 Installation & Database Connection Guide
+## Installation & Database Connection Guide
 
 Follow these steps to recreate the database in SSMS and link it to the C# Windows Forms application:
 
@@ -177,7 +177,7 @@ GO
 
 ---
 
-## 🔑 Sample Test Credentials
+## Sample Test Credentials
 
 Once `INFODBM_Records.sql` is executed, you can log in and test all three user roles using these sample accounts:
 
