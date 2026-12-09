@@ -99,11 +99,11 @@ Because this project uses **.NET Framework `4.7.2` Windows Forms** and **Entity 
 
 1. Open the **Visual Studio Installer** > click **Modify** on **Visual Studio 2022**.
 2. Under the **Workloads** tab, check:
-   * ✅ **.NET desktop development**
+   * x **.NET desktop development**
 3. Switch to the **Individual components** tab, search for, and check:
-   * ✅ **Entity Framework 6 tools** *(Required to open, edit, and update the `BeParkModel.edmx` designer without XML/build errors)*
-   * ✅ **.NET Framework 4.7.2 targeting pack**
-   * ✅ **SQL Server Data Tools (SSDT)** *(Optional, recommended for local database inspection)*
+   * x **Entity Framework 6 tools** *(Required to open, edit, and update the `BeParkModel.edmx` designer without XML/build errors)*
+   * x **.NET Framework 4.7.2 targeting pack**
+   * x **SQL Server Data Tools (SSDT)** *(Optional, recommended for local database inspection)*
 4. Click **Modify** to finish installing.
 
 ---
